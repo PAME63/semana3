@@ -12,4 +12,4 @@ class Mascota:
         print(f"Edad: {self.edad}")
 
     def prestar(self):
-        print(f"la mascota '{self.mascota}' ha sido vendido.")
+        print(f"la mascota '{self.nombre}' ha sido prestado.")
