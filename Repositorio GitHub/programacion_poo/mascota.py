@@ -13,3 +13,4 @@ class Mascota:
 
     def prestar(self):
         print(f"la mascota '{self.nombre}' ha sido prestado.")
+        
